@@ -1,226 +1,100 @@
 ---
 title: "Prévention vaccinale des infections du SNC"
 subtitle: "Fiche de révision – DEMS Microbiologie"
-part: "Infections virales du SNC"
-order: 26
+part: "Infections bactériennes du SNC"
+order: 146
 ---
 
 <div class="banner">
-  <div class="l1">
-    <div class="t">Prévention vaccinale des infections du SNC</div>
-    <div class="s">Fiche de révision – DEMS Microbiologie</div>
-  </div>
+  <div class="l1"><div class="t">Prévention vaccinale des infections du SNC</div><div class="s">Fiche de révision – DEMS Microbiologie</div></div>
   <div class="au">Dr. Wail NAMOUNE</div>
-  <div class="l2"><b>Module</b> Vaccinologie · <b>Thème</b> Méningites et encéphalites évitables · <b>Mots-clés</b> conjugué vs PS, PEV algérien 2026, PEP rage</div>
+  <div class="l2"><b>Module</b> Microbiologie médicale · <b>Thème</b> Méningites et encéphalites à prévention vaccinale · <b>Mots-clés</b> vaccins conjugués, PEV, terrain à risque, post-exposition</div>
 </div>
-
-<div class="box fig pu"><div class="bt">Schéma — Calendrier, mécanisme de la conjugaison, prophylaxie de la rage</div><div class="bb">
-<svg viewBox="0 0 760 330" xmlns="http://www.w3.org/2000/svg" font-family="Liberation Sans, Arial, sans-serif">
-  <defs>
-    <marker id="ar" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L8,4 L0,8 z" fill="#444"/></marker>
-  </defs>
-
-  <text x="4" y="11" font-size="9.5" font-weight="700" fill="#6b2a78">A · PEV algérien (arrêté du 03/07/2018 complété le 28/04/2026) — valences à cible SNC en couleur</text>
-  <line x1="10" y1="30" x2="750" y2="30" stroke="#6b2a78" stroke-width="1.2" marker-end="url(#ar)"/>
-  <g font-size="8.5" font-weight="700" fill="#111" text-anchor="middle">
-    <text x="42" y="24">Naissance</text><text x="122" y="24">2 mois</text><text x="202" y="24">4 mois</text>
-    <text x="282" y="24">11 mois</text><text x="362" y="24">12 mois</text><text x="442" y="24">18 mois</text>
-    <text x="522" y="24">6 ans</text><text x="602" y="24">11–13 ans</text><text x="692" y="24">16–18 ans</text>
-  </g>
-  <g fill="#6b2a78">
-    <circle cx="42" cy="30" r="3"/><circle cx="122" cy="30" r="3"/><circle cx="202" cy="30" r="3"/><circle cx="282" cy="30" r="3"/>
-    <circle cx="362" cy="30" r="3"/><circle cx="442" cy="30" r="3"/><circle cx="522" cy="30" r="3"/><circle cx="602" cy="30" r="3"/><circle cx="692" cy="30" r="3"/>
-  </g>
-  <g font-size="8" font-weight="700" text-anchor="middle">
-    <rect x="6" y="38" width="72" height="13" rx="3" fill="#6b2a78"/><text x="42" y="47.5" fill="#fff">BCG</text>
-    <rect x="6" y="53" width="72" height="13" rx="3" fill="#cfcfcf"/><text x="42" y="62.5" fill="#333">HBV</text>
-    <rect x="86" y="38" width="72" height="13" rx="3" fill="#b3262c"/><text x="122" y="47.5" fill="#fff">Hib (hexa)</text>
-    <rect x="86" y="53" width="72" height="13" rx="3" fill="#1d4f9a"/><text x="122" y="62.5" fill="#fff">VPI (hexa)</text>
-    <rect x="86" y="68" width="72" height="13" rx="3" fill="#1d4f9a"/><text x="122" y="77.5" fill="#fff">VPO</text>
-    <rect x="86" y="83" width="72" height="13" rx="3" fill="#d9731a"/><text x="122" y="92.5" fill="#fff">VPC</text>
-    <rect x="166" y="38" width="72" height="13" rx="3" fill="#b3262c"/><text x="202" y="47.5" fill="#fff">Hib (hexa)</text>
-    <rect x="166" y="53" width="72" height="13" rx="3" fill="#1d4f9a"/><text x="202" y="62.5" fill="#fff">VPI (hexa)</text>
-    <rect x="166" y="68" width="72" height="13" rx="3" fill="#1d4f9a"/><text x="202" y="77.5" fill="#fff">VPO</text>
-    <rect x="166" y="83" width="72" height="13" rx="3" fill="#d9731a"/><text x="202" y="92.5" fill="#fff">VPC</text>
-    <rect x="246" y="38" width="72" height="13" rx="3" fill="#2b8a4c"/><text x="282" y="47.5" fill="#fff">ROR 1</text>
-    <rect x="326" y="38" width="72" height="13" rx="3" fill="#b3262c"/><text x="362" y="47.5" fill="#fff">Hib (hexa)</text>
-    <rect x="326" y="53" width="72" height="13" rx="3" fill="#1d4f9a"/><text x="362" y="62.5" fill="#fff">VPI (hexa)</text>
-    <rect x="326" y="68" width="72" height="13" rx="3" fill="#1d4f9a"/><text x="362" y="77.5" fill="#fff">VPO</text>
-    <rect x="326" y="83" width="72" height="13" rx="3" fill="#d9731a"/><text x="362" y="92.5" fill="#fff">VPC (rappel)</text>
-    <rect x="406" y="38" width="72" height="13" rx="3" fill="#2b8a4c"/><text x="442" y="47.5" fill="#fff">ROR 2</text>
-    <rect x="486" y="38" width="72" height="13" rx="3" fill="#cfcfcf"/><text x="522" y="47.5" fill="#333">DTCa</text>
-    <rect x="486" y="53" width="72" height="13" rx="3" fill="#1d4f9a"/><text x="522" y="62.5" fill="#fff">VPI</text>
-    <rect x="566" y="38" width="72" height="13" rx="3" fill="#cfcfcf"/><text x="602" y="47.5" fill="#333">dT adulte</text>
-    <rect x="566" y="53" width="72" height="13" rx="3" fill="#cfcfcf"/><text x="602" y="62.5" fill="#333">HPV (2026)</text>
-    <rect x="652" y="38" width="80" height="13" rx="3" fill="#cfcfcf"/><text x="692" y="47.5" fill="#333">dT (puis /10 ans)</text>
-  </g>
-  <text x="4" y="110" font-size="7.5" fill="#444">Hexavalent = DTCa-Hib-VPI-HBV · 2026 : VPO dès 2 mois en plus du VPI, VPC à valence &gt; 13, HPV à 11–13 ans</text>
-  <rect x="484" y="72" width="274" height="44" rx="3" fill="#f6eef8" stroke="#6b2a78" stroke-width="0.6"/>
-  <text x="490" y="83" font-size="8" font-weight="700" fill="#6b2a78">Hors PEV — indications ciblées :</text>
-  <text x="490" y="95" font-size="7.5" fill="#222">MenACWY conj. / MenB : asplénie, déficit C′, Hajj-Omra, contacts</text>
-  <text x="490" y="107" font-size="7.5" fill="#222">Rage (PEP ± PrEP) · EJ / TBE : voyageurs · Varicelle (VZV)</text>
-
-  <line x1="2" y1="121" x2="758" y2="121" stroke="#cfcfcf" stroke-width="0.8"/>
-  <line x1="381" y1="126" x2="381" y2="326" stroke="#cfcfcf" stroke-width="0.8"/>
-
-  <text x="4" y="135" font-size="9.5" font-weight="700" fill="#6b2a78">B · Polysaccharidique vs conjugué</text>
-  <text x="4" y="151" font-size="8.5" font-weight="700" fill="#8a5a1c">Polysaccharidique (VPP23, MenPS)</text>
-  <line x1="12" y1="168" x2="52" y2="168" stroke="#8a5a1c" stroke-width="0.8"/>
-  <g fill="#e8a33d" stroke="#8a5a1c" stroke-width="0.6">
-    <circle cx="12" cy="168" r="4"/><circle cx="22" cy="168" r="4"/><circle cx="32" cy="168" r="4"/><circle cx="42" cy="168" r="4"/><circle cx="52" cy="168" r="4"/>
-  </g>
-  <line x1="60" y1="168" x2="84" y2="168" stroke="#444" stroke-width="0.8" marker-end="url(#ar)"/>
-  <circle cx="100" cy="168" r="13" fill="#1d4f9a"/><text x="100" y="171" font-size="8.5" font-weight="700" fill="#fff" text-anchor="middle">LB</text>
-  <line x1="115" y1="168" x2="138" y2="168" stroke="#444" stroke-width="0.8" marker-end="url(#ar)"/>
-  <rect x="140" y="160" width="108" height="16" rx="3" fill="#fbe3c4" stroke="#8a5a1c" stroke-width="0.6"/>
-  <text x="194" y="171" font-size="7.5" text-anchor="middle">IgM (± IgG2), brève</text>
-  <g font-size="7.5" fill="#222">
-    <text x="256" y="163">• T-indépendant (TI-2)</text>
-    <text x="256" y="174">• pas de mémoire, pas de rappel</text>
-    <text x="256" y="185">• <tspan fill="#b3262c" font-weight="700">inefficace &lt; 2 ans</tspan></text>
-  </g>
-  <text x="4" y="199" font-size="7.5" fill="#b3262c" font-weight="700">→ pas d'effet sur le portage ; hyporéactivité après doses répétées</text>
-
-  <text x="4" y="216" font-size="8.5" font-weight="700" fill="#2b8a4c">Conjugué (VPC, Hib PRP-T, MenACWY conj.)</text>
-  <line x1="12" y1="238" x2="48" y2="238" stroke="#8a5a1c" stroke-width="0.8"/>
-  <g fill="#e8a33d" stroke="#8a5a1c" stroke-width="0.6">
-    <circle cx="12" cy="238" r="4"/><circle cx="22" cy="238" r="4"/><circle cx="32" cy="238" r="4"/><circle cx="42" cy="238" r="4"/>
-  </g>
-  <rect x="48" y="231" width="20" height="14" rx="2" fill="#2b8a4c"/>
-  <line x1="72" y1="238" x2="104" y2="238" stroke="#444" stroke-width="0.8" marker-end="url(#ar)"/>
-  <circle cx="120" cy="238" r="13" fill="#1d4f9a"/><text x="120" y="241" font-size="8.5" font-weight="700" fill="#fff" text-anchor="middle">LB</text>
-  <line x1="134" y1="232" x2="181" y2="232" stroke="#444" stroke-width="0.8" marker-end="url(#ar)"/>
-  <text x="158" y="227" font-size="7" fill="#444" text-anchor="middle">peptide/CMH-II</text>
-  <circle cx="198" cy="238" r="15" fill="#d9731a"/><text x="198" y="241" font-size="7.5" font-weight="700" fill="#fff" text-anchor="middle">LT CD4</text>
-  <line x1="182" y1="245" x2="135" y2="245" stroke="#444" stroke-width="0.8" marker-end="url(#ar)"/>
-  <text x="140" y="262" font-size="7" fill="#444" text-anchor="middle">aide Tfh (CD40L, IL-21)</text>
-  <line x1="214" y1="238" x2="230" y2="238" stroke="#444" stroke-width="0.8" marker-end="url(#ar)"/>
-  <rect x="232" y="224" width="140" height="30" rx="3" fill="#d6ecdc" stroke="#2b8a4c" stroke-width="0.6"/>
-  <text x="302" y="236" font-size="7.5" text-anchor="middle">Centre germinatif → IgG</text>
-  <text x="302" y="248" font-size="7.5" text-anchor="middle">mémoire B, maturation d'affinité</text>
-  <g font-size="7.5">
-    <text x="4" y="277" fill="#2b8a4c" font-weight="700">→ efficace dès 2 mois · effet rappel · ↓ portage → immunité de groupe</text>
-    <text x="4" y="290" fill="#222"><tspan font-weight="700">Porteuses :</tspan> CRM197 (toxine diphtérique mutée), anatoxine tétanique, OMP</text>
-    <text x="4" y="303" fill="#222"><tspan font-weight="700" fill="#b3262c">Limite :</tspan> remplacement sérotypique (19A après VPC7) → VPC15 / VPC20</text>
-    <text x="4" y="316" fill="#222"><tspan font-weight="700">MenB :</tspan> PS B = acide polysialique ≈ NCAM humain → vaccins protéiques</text>
-    <text x="4" y="327" fill="#222">(fHbp, NHBA, NadA, OMV) : 4CMenB, MenB-fHbp</text>
-  </g>
-
-  <text x="392" y="135" font-size="9.5" font-weight="700" fill="#b3262c">C · Rage : prophylaxie post-exposition (OMS 2018)</text>
-  <rect x="494" y="142" width="160" height="14" rx="3" fill="#eeeeee" stroke="#777" stroke-width="0.6"/>
-  <text x="574" y="152" font-size="8" font-weight="700" text-anchor="middle">Exposition à un animal suspect</text>
-  <g stroke="#444" stroke-width="0.8" fill="none">
-    <line x1="560" y1="156" x2="452" y2="169" marker-end="url(#ar)"/>
-    <line x1="574" y1="156" x2="574" y2="169" marker-end="url(#ar)"/>
-    <line x1="588" y1="156" x2="696" y2="169" marker-end="url(#ar)"/>
-  </g>
-  <rect x="392" y="171" width="116" height="13" rx="2" fill="#999"/><text x="450" y="180.5" font-size="8" font-weight="700" fill="#fff" text-anchor="middle">Catégorie I</text>
-  <rect x="392" y="184" width="116" height="40" fill="#f2f2f2" stroke="#999" stroke-width="0.6"/>
-  <g font-size="7.5" text-anchor="middle"><text x="450" y="197">Toucher, nourrir</text><text x="450" y="208">Léchage peau saine</text></g>
-  <rect x="516" y="171" width="116" height="13" rx="2" fill="#d9731a"/><text x="574" y="180.5" font-size="8" font-weight="700" fill="#fff" text-anchor="middle">Catégorie II</text>
-  <rect x="516" y="184" width="116" height="40" fill="#fdebd9" stroke="#d9731a" stroke-width="0.6"/>
-  <g font-size="7.5" text-anchor="middle"><text x="574" y="195">Mordillage peau nue</text><text x="574" y="206">Griffure / abrasion</text><text x="574" y="217">sans saignement</text></g>
-  <rect x="640" y="171" width="116" height="13" rx="2" fill="#b3262c"/><text x="698" y="180.5" font-size="8" font-weight="700" fill="#fff" text-anchor="middle">Catégorie III</text>
-  <rect x="640" y="184" width="116" height="40" fill="#f8dcdc" stroke="#b3262c" stroke-width="0.6"/>
-  <g font-size="7.5" text-anchor="middle"><text x="698" y="195">Morsure/griffure transderm.</text><text x="698" y="206">Léchage peau lésée/muqueuse</text><text x="698" y="217">Contact chauve-souris</text></g>
-  <g stroke="#444" stroke-width="0.8"><line x1="450" y1="224" x2="450" y2="231" marker-end="url(#ar)"/><line x1="574" y1="224" x2="574" y2="231" marker-end="url(#ar)"/><line x1="698" y1="224" x2="698" y2="231" marker-end="url(#ar)"/></g>
-  <g font-size="8" font-weight="700" text-anchor="middle" fill="#fff">
-    <rect x="392" y="233" width="116" height="15" rx="3" fill="#999"/><text x="450" y="243.5">Pas de PEP</text>
-    <rect x="516" y="233" width="116" height="15" rx="3" fill="#d9731a"/><text x="574" y="243.5">Lavage + vaccin</text>
-    <rect x="640" y="233" width="116" height="15" rx="3" fill="#b3262c"/><text x="698" y="243.5">Lavage + vaccin + IgR</text>
-  </g>
-  <rect x="392" y="254" width="364" height="74" rx="3" fill="#fafafa" stroke="#bbb" stroke-width="0.6"/>
-  <g font-size="7.5" fill="#222">
-    <text x="398" y="265"><tspan font-weight="700">Toujours :</tspan> lavage eau + savon ≥ 15 min, antisepsie, prophylaxie antitétanique</text>
-    <text x="398" y="277" font-weight="700" fill="#1d4f9a">Schémas OMS (vaccin cellulaire inactivé, Vero/PCEC/HDCV) :</text>
-    <text x="398" y="289">• IM 4 doses : J0 · J3 · J7 · J14–28</text>
-    <text x="578" y="289">• IM 2-1-1 (Zagreb) : J0 ×2 · J7 · J21</text>
-    <text x="398" y="301">• ID 1 semaine, 2 sites : J0 · J3 · J7</text>
-    <text x="578" y="301">• Déjà vacciné : J0 + J3, <tspan font-weight="700">sans IgR</tspan></text>
-    <text x="398" y="313"><tspan font-weight="700">IgR :</tspan> infiltration intra/péri-lésionnelle, possible jusqu'à J7 après la 1re dose</text>
-    <text x="398" y="324" fill="#b3262c" font-weight="700">Arrêt si chien/chat sain à J10 · morsure tête/cou/mains = cat. III</text>
-  </g>
-</svg>
-<div class="cap"><b>A</b> : <b style="color:#6b2a78">BCG</b> (méningite tuberculeuse) · <b style="color:#b3262c">Hib</b> · <b style="color:#d9731a">pneumocoque</b> · <b style="color:#1d4f9a">poliovirus</b> · <b style="color:#2b8a4c">ROR</b> (rougeole → encéphalite/PESS ; oreillons → méningite) · gris = valences sans cible SNC. <b>B</b> : <b style="color:#e8a33d">ambre</b> = polysaccharide capsulaire, <b style="color:#2b8a4c">vert</b> = protéine porteuse. <b>C</b> : couleur = gravité de l'exposition.</div>
+<div class="box fig pu"><div class="bt">Schéma — Calendrier, principe de conjugaison, vaccins ciblés</div><div class="bb">
+<svg viewBox="0 0 760 292" xmlns="http://www.w3.org/2000/svg" font-family="Liberation Sans, Arial, sans-serif"><defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#555"/></marker></defs><text x="2" y="11" font-size="10" fill="#6b2a78" text-anchor="start" font-weight="700">A. PEV algérien : valences protégeant le SNC</text><line x1="4" y1="34" x2="754" y2="34" stroke="#555" stroke-width="1" marker-end="url(#a)"/><circle cx="53" cy="34" r="3.5" fill="#6b2a78"/><text x="53" y="27" font-size="9" fill="#111" text-anchor="middle" font-weight="700">Naissance</text><rect x="8" y="42" width="90" height="14" rx="4" fill="#e8a33d" stroke="none" stroke-width="0.8"/><text x="53" y="52" font-size="8.5" fill="#111" text-anchor="middle" font-weight="700">BCG</text><circle cx="159" cy="34" r="3.5" fill="#6b2a78"/><text x="159" y="27" font-size="9" fill="#111" text-anchor="middle" font-weight="700">2 mois</text><rect x="114" y="42" width="90" height="14" rx="4" fill="#1d4f9a" stroke="none" stroke-width="0.8"/><text x="159" y="52" font-size="8.5" fill="#fff" text-anchor="middle" font-weight="700">Hib (hexa)</text><rect x="114" y="59" width="90" height="14" rx="4" fill="#1d4f9a" stroke="none" stroke-width="0.8"/><text x="159" y="69" font-size="8.5" fill="#fff" text-anchor="middle" font-weight="700">Pneumo VPC</text><rect x="114" y="76" width="90" height="14" rx="4" fill="#2b8a4c" stroke="none" stroke-width="0.8"/><text x="159" y="86" font-size="8.5" fill="#fff" text-anchor="middle" font-weight="700">VPI + VPO</text><circle cx="265" cy="34" r="3.5" fill="#6b2a78"/><text x="265" y="27" font-size="9" fill="#111" text-anchor="middle" font-weight="700">4 mois</text><rect x="220" y="42" width="90" height="14" rx="4" fill="#1d4f9a" stroke="none" stroke-width="0.8"/><text x="265" y="52" font-size="8.5" fill="#fff" text-anchor="middle" font-weight="700">Hib (hexa)</text><rect x="220" y="59" width="90" height="14" rx="4" fill="#1d4f9a" stroke="none" stroke-width="0.8"/><text x="265" y="69" font-size="8.5" fill="#fff" text-anchor="middle" font-weight="700">Pneumo VPC</text><rect x="220" y="76" width="90" height="14" rx="4" fill="#2b8a4c" stroke="none" stroke-width="0.8"/><text x="265" y="86" font-size="8.5" fill="#fff" text-anchor="middle" font-weight="700">VPI + VPO</text><circle cx="371" cy="34" r="3.5" fill="#6b2a78"/><text x="371" y="27" font-size="9" fill="#111" text-anchor="middle" font-weight="700">11 mois</text><rect x="326" y="42" width="90" height="14" rx="4" fill="#2b8a4c" stroke="none" stroke-width="0.8"/><text x="371" y="52" font-size="8.5" fill="#fff" text-anchor="middle" font-weight="700">ROR 1</text><circle cx="477" cy="34" r="3.5" fill="#6b2a78"/><text x="477" y="27" font-size="9" fill="#111" text-anchor="middle" font-weight="700">12 mois</text><rect x="432" y="42" width="90" height="14" rx="4" fill="#1d4f9a" stroke="none" stroke-width="0.8"/><text x="477" y="52" font-size="8.5" fill="#fff" text-anchor="middle" font-weight="700">Hib (hexa)</text><rect x="432" y="59" width="90" height="14" rx="4" fill="#1d4f9a" stroke="none" stroke-width="0.8"/><text x="477" y="69" font-size="8.5" fill="#fff" text-anchor="middle" font-weight="700">Pneumo VPC</text><rect x="432" y="76" width="90" height="14" rx="4" fill="#2b8a4c" stroke="none" stroke-width="0.8"/><text x="477" y="86" font-size="8.5" fill="#fff" text-anchor="middle" font-weight="700">VPI + VPO</text><circle cx="583" cy="34" r="3.5" fill="#6b2a78"/><text x="583" y="27" font-size="9" fill="#111" text-anchor="middle" font-weight="700">18 mois</text><rect x="538" y="42" width="90" height="14" rx="4" fill="#2b8a4c" stroke="none" stroke-width="0.8"/><text x="583" y="52" font-size="8.5" fill="#fff" text-anchor="middle" font-weight="700">ROR 2</text><circle cx="689" cy="34" r="3.5" fill="#6b2a78"/><text x="689" y="27" font-size="9" fill="#111" text-anchor="middle" font-weight="700">6 ans</text><rect x="644" y="42" width="90" height="14" rx="4" fill="#2b8a4c" stroke="none" stroke-width="0.8"/><text x="689" y="52" font-size="8.5" fill="#fff" text-anchor="middle" font-weight="700">VPI</text><text x="2" y="109" font-size="10" fill="#6b2a78" text-anchor="start" font-weight="700">B. Pourquoi conjuguer la capsule ?</text><text x="2" y="123" font-size="8.5" fill="#b3262c" text-anchor="start" font-weight="700">Polyosidique (VPP23, méningo ACWY non conjugué)</text><rect x="2" y="128" width="98" height="28" rx="4" fill="#fbe3e4" stroke="#b3262c" stroke-width="0.8"/><text x="51.0" y="140" font-size="8" fill="#111" text-anchor="middle" font-weight="700">Polyoside seul</text><text x="51.0" y="151" font-size="7.5" fill="#333" text-anchor="middle">antigène T-indépendant</text><line x1="101" y1="142" x2="115" y2="142" stroke="#555" stroke-width="1" marker-end="url(#a)"/><rect x="117" y="128" width="98" height="28" rx="4" fill="#fbe3e4" stroke="#b3262c" stroke-width="0.8"/><text x="166.0" y="140" font-size="8" fill="#111" text-anchor="middle" font-weight="700">Lymphocyte B</text><text x="166.0" y="151" font-size="7.5" fill="#333" text-anchor="middle">sans aide T</text><line x1="216" y1="142" x2="230" y2="142" stroke="#555" stroke-width="1" marker-end="url(#a)"/><rect x="232" y="128" width="138" height="28" rx="4" fill="#fbe3e4" stroke="#b3262c" stroke-width="0.8"/><text x="301.0" y="140" font-size="8" fill="#111" text-anchor="middle" font-weight="700">IgM &gt; IgG, brève</text><text x="301.0" y="151" font-size="7.5" fill="#333" text-anchor="middle">pas de mémoire · faible &lt; 2 ans</text><text x="2" y="173" font-size="8.5" fill="#2b8a4c" text-anchor="start" font-weight="700">Conjugué (Hib, VPC, méningo C / ACWY)</text><rect x="2" y="178" width="98" height="28" rx="4" fill="#e2f2e7" stroke="#2b8a4c" stroke-width="0.8"/><text x="51.0" y="190" font-size="8" fill="#111" text-anchor="middle" font-weight="700">Polyoside + protéine</text><text x="51.0" y="201" font-size="7.5" fill="#333" text-anchor="middle">porteuse (TT, CRM197)</text><line x1="101" y1="192" x2="115" y2="192" stroke="#555" stroke-width="1" marker-end="url(#a)"/><rect x="117" y="178" width="98" height="28" rx="4" fill="#e2f2e7" stroke="#2b8a4c" stroke-width="0.8"/><text x="166.0" y="190" font-size="8" fill="#111" text-anchor="middle" font-weight="700">B → peptide / CMH II</text><text x="166.0" y="201" font-size="7.5" fill="#333" text-anchor="middle">aide T CD4 (TFH)</text><line x1="216" y1="192" x2="230" y2="192" stroke="#555" stroke-width="1" marker-end="url(#a)"/><rect x="232" y="178" width="138" height="28" rx="4" fill="#e2f2e7" stroke="#2b8a4c" stroke-width="0.8"/><text x="301.0" y="190" font-size="8" fill="#111" text-anchor="middle" font-weight="700">IgG avides + mémoire</text><text x="301.0" y="201" font-size="7.5" fill="#333" text-anchor="middle">efficace dès le nourrisson</text><line x1="301" y1="207" x2="301" y2="218" stroke="#555" stroke-width="1" marker-end="url(#a)"/><rect x="117" y="220" width="253" height="26" rx="4" fill="#2b8a4c" stroke="none" stroke-width="0.8"/><text x="243" y="231" font-size="8.5" fill="#fff" text-anchor="middle" font-weight="700">↓ portage rhinopharyngé</text><text x="243" y="241" font-size="8" fill="#fff" text-anchor="middle">→ immunité de groupe</text><rect x="2" y="254" width="368" height="34" rx="4" fill="#f2eaf4" stroke="#6b2a78" stroke-width="0.8"/><text x="8" y="267" font-size="8" fill="#111" text-anchor="start" font-weight="700">MenB : capsule (acide polysialique) ≈ NCAM humaine → non immunogène</text><text x="8" y="280" font-size="8" fill="#333" text-anchor="start">→ vaccins protéiques : 4CMenB (fHbp, NadA, NHBA, OMV) ou bivalent fHbp</text><line x1="380" y1="100" x2="380" y2="290" stroke="#bbb" stroke-width="0.8"/><text x="390" y="109" font-size="10" fill="#6b2a78" text-anchor="start" font-weight="700">C. Hors PEV systématique : selon le risque</text><rect x="390" y="116" width="118" height="18" rx="4" fill="#1d4f9a" stroke="none" stroke-width="0.8"/><text x="449" y="128" font-size="8" fill="#fff" text-anchor="middle" font-weight="700">Méningocoque ACWY / B</text><rect x="511" y="116" width="247" height="18" rx="4" fill="#f4f4f4" stroke="#cfcfcf" stroke-width="0.8"/><text x="515" y="128" font-size="8" fill="#111" text-anchor="start">Hajj-Omra (ACWY), aspléniques, complément, labo</text><rect x="390" y="137" width="118" height="18" rx="4" fill="#1d4f9a" stroke="none" stroke-width="0.8"/><text x="449" y="149" font-size="8" fill="#fff" text-anchor="middle" font-weight="700">Pneumocoque (VPC)</text><rect x="511" y="137" width="247" height="18" rx="4" fill="#f4f4f4" stroke="#cfcfcf" stroke-width="0.8"/><text x="515" y="149" font-size="8" fill="#111" text-anchor="start">asplénie, brèche méningée, implant cochléaire, ID</text><rect x="390" y="158" width="118" height="18" rx="4" fill="#2b8a4c" stroke="none" stroke-width="0.8"/><text x="449" y="170" font-size="8" fill="#fff" text-anchor="middle" font-weight="700">Rage (inactivé)</text><rect x="511" y="158" width="247" height="18" rx="4" fill="#f4f4f4" stroke="#cfcfcf" stroke-width="0.8"/><text x="515" y="170" font-size="8" fill="#111" text-anchor="start">post-exposition ; pré-exposition si risque</text><rect x="390" y="179" width="118" height="18" rx="4" fill="#2b8a4c" stroke="none" stroke-width="0.8"/><text x="449" y="191" font-size="8" fill="#fff" text-anchor="middle" font-weight="700">Varicelle / zona</text><rect x="511" y="179" width="247" height="18" rx="4" fill="#f4f4f4" stroke="#cfcfcf" stroke-width="0.8"/><text x="515" y="191" font-size="8" fill="#111" text-anchor="start">encéphalite, vasculopathie · zona : RZV (non vivant, ID : oui)</text><rect x="390" y="200" width="118" height="18" rx="4" fill="#2b8a4c" stroke="none" stroke-width="0.8"/><text x="449" y="212" font-size="8" fill="#fff" text-anchor="middle" font-weight="700">Grippe</text><rect x="511" y="200" width="247" height="18" rx="4" fill="#f4f4f4" stroke="#cfcfcf" stroke-width="0.8"/><text x="515" y="212" font-size="8" fill="#111" text-anchor="start">prévient l'encéphalopathie grippale</text><rect x="390" y="221" width="118" height="18" rx="4" fill="#2b8a4c" stroke="none" stroke-width="0.8"/><text x="449" y="233" font-size="8" fill="#fff" text-anchor="middle" font-weight="700">Encéphalite japonaise</text><rect x="511" y="221" width="247" height="18" rx="4" fill="#f4f4f4" stroke="#cfcfcf" stroke-width="0.8"/><text x="515" y="233" font-size="8" fill="#111" text-anchor="start">voyage / séjour en zone d'Asie endémique</text><rect x="390" y="242" width="118" height="18" rx="4" fill="#2b8a4c" stroke="none" stroke-width="0.8"/><text x="449" y="254" font-size="8" fill="#fff" text-anchor="middle" font-weight="700">Encéphalite à tiques</text><rect x="511" y="242" width="247" height="18" rx="4" fill="#f4f4f4" stroke="#cfcfcf" stroke-width="0.8"/><text x="515" y="254" font-size="8" fill="#111" text-anchor="start">séjour rural / forestier en zone d'endémie</text><rect x="390" y="265" width="368" height="23" rx="4" fill="#fbe3e4" stroke="#b3262c" stroke-width="0.8"/><text x="574" y="275" font-size="8" fill="#b3262c" text-anchor="middle" font-weight="700">Pas de vaccin disponible en pratique : HSV, Listeria, streptocoque B,</text><text x="574" y="284" font-size="8" fill="#b3262c" text-anchor="middle" font-weight="700">E. coli K1, cryptocoque, virus West Nile (chez l'homme)</text></svg>
+<div class="cap">Code couleur : <b style="color:#1d4f9a">vaccin antibactérien capsulaire</b> · <b style="color:#2b8a4c">vaccin antiviral (A, C)</b> · <b style="color:#b8860b">BCG</b>. Panneau B : <b style="color:#b3262c">réponse limitée</b> / <b style="color:#2b8a4c">réponse protectrice</b>. PEV : arrêté du 3/07/2018 complété le 28/04/2026 (VPC à valence élargie, ex-VPC13). Hexa = DTCa-Hib-VPI-HépB.</div>
 </div></div>
 
 <div class="cols">
-
 <div class="col">
-
-<div class="box bl"><div class="bt">Panorama : agents des infections du SNC et vaccins</div><div class="bb">
+<div class="box bl"><div class="bt">Agents ciblés et vaccins</div><div class="bb">
 <table class="mt">
-  <tr><th>Agent</th><th>Vaccin (type)</th><th>Algérie</th></tr>
-  <tr><td><i>H. influenzae</i> b</td><td>PRP-T conjugué (hexavalent)</td><td>PEV 2-4-12 m</td></tr>
-  <tr><td><i>S. pneumoniae</i></td><td>VPC conjugué ; VPP23 (PS, ≥ 2 ans)</td><td>PEV 2-4-12 m</td></tr>
-  <tr><td><i>N. meningitidis</i> ACWY(X)</td><td>MenACWY conjugué ; MenFive ACWYX (OMS 2023)</td><td>Hors PEV</td></tr>
-  <tr><td><i>N. meningitidis</i> B</td><td>4CMenB, MenB-fHbp (protéiques)</td><td>Hors PEV</td></tr>
-  <tr><td><i>M. tuberculosis</i></td><td>BCG (vivant) → méningite TB, miliaire de l'enfant</td><td>Naissance</td></tr>
-  <tr><td>Poliovirus 1-3</td><td>VPI (Salk, inactivé) + VPO bivalent (Sabin 1+3)</td><td>PEV</td></tr>
-  <tr><td>Rougeole, oreillons</td><td>ROR (vivant atténué)</td><td>11 et 18 m</td></tr>
-  <tr><td>VZV</td><td>Varicelle (vivant atténué)</td><td>Hors PEV</td></tr>
-  <tr><td>Virus rabique</td><td>Cellulaire inactivé ± IgR</td><td>PEP / PrEP</td></tr>
-  <tr><td>EJ / TBE</td><td>Inactivés (Asie / Europe centrale-est)</td><td>Voyageurs</td></tr>
+<tr><th>Agent → atteinte</th><th>Vaccin (nature)</th><th>Limites / points clés</th></tr>
+<tr><td><i>H. influenzae</i> b → méningite</td><td>PRP conjugué</td><td>Rien contre non typables ni autres sérotypes capsulaires</td></tr>
+<tr><td><i>S. pneumoniae</i> → méningite</td><td>VPC 13/15/20 ; VPC21 (adulte) ; VPP23 (≥ 2 ans)</td><td>Sérotypes vaccinaux seuls ; <span class="r">remplacement sérotypique</span></td></tr>
+<tr><td><i>N. meningitidis</i> → méningite, purpura</td><td>Conjugués A, C, ACWY (+X) ; protéiques B ; ABCWY (≥ 10 ans)</td><td>Dépend du sérogroupe ; commutation capsulaire</td></tr>
+<tr><td><i>M. tuberculosis</i> → méningite</td><td>BCG (vivant)</td><td>Protège surtout l'enfant des formes graves (méningite, miliaire)</td></tr>
+<tr><td>Poliovirus 1-3 → paralysie flasque</td><td>VPI (inactivé 1,2,3) ; VPOb (vivant, 1 et 3) ; nVPO2 (flambées cVDPV2)</td><td>VPO : immunité intestinale, risque de paralysie vaccinale et de VDPV</td></tr>
+<tr><td>Oreillons → méningite, encéphalite</td><td>ROR (vivant)</td><td>Souches Urabe, Leningrad-Zagreb : <span class="r">méningites aseptiques</span></td></tr>
+<tr><td>Rougeole → encéphalite, MIBE, PESS</td><td>ROR</td><td>2 doses ; couverture ≥ 95 % pour interrompre la transmission</td></tr>
+<tr><td>Rubéole → encéphalite, SRC</td><td>ROR</td><td>SRC : atteinte neurologique congénitale</td></tr>
 </table>
 </div></div>
 
-<div class="box rd"><div class="bt">Corrélats sérologiques de protection</div><div class="bb">
+<div class="box db"><div class="bt">Corrélats de protection et suivi au laboratoire</div><div class="bb">
 <table class="mt">
-  <tr><th>Agent</th><th>Seuil protecteur</th></tr>
-  <tr><td>Hib</td><td>anti-PRP ≥ 0,15 µg/mL (court terme) ; ≥ 1 µg/mL (long terme)</td></tr>
-  <tr><td>Pneumocoque</td><td>IgG anti-PS ≥ 0,35 µg/mL (ELISA OMS, nourrisson après VPC)</td></tr>
-  <tr><td>Méningocoque</td><td>activité bactéricide hSBA ≥ 1:4 (complément humain) ; rSBA ≥ 1:8</td></tr>
-  <tr><td>Rage</td><td>Ac neutralisants ≥ 0,5 UI/mL (RFFIT / FAVN)</td></tr>
-  <tr><td>Poliovirus</td><td>Ac neutralisants ≥ 1:8</td></tr>
+<tr><th>Cible</th><th>Seuil usuel / test</th></tr>
+<tr><td>Hib</td><td>anti-PRP ≥ 0,15 µg/mL (court terme) ; ≥ 1 µg/mL (long terme)</td></tr>
+<tr><td>Pneumocoque</td><td>IgG ≥ 0,35 µg/mL (seuil populationnel, nourrisson) ; OPA</td></tr>
+<tr><td>Méningocoque</td><td>activité bactéricide sérique : hSBA ≥ 1/4</td></tr>
+<tr><td>Poliovirus</td><td>neutralisation ≥ 1/8</td></tr>
+<tr><td>Rage</td><td>Ac neutralisants ≥ 0,5 UI/mL</td></tr>
 </table>
-<p><span class="h">Effecteur</span> : Ac anticapsulaires → <b>bactéricidie dépendante du complément</b> (méningocoque) et <b>opsonophagocytose</b> (pneumocoque, Hib) ; virus → Ac neutralisants.</p>
+<p><span class="h">Surveillance</span> : LCR → culture, PCR ; <b>sérotypage / sérogroupage</b> des isolats → échecs vaccinaux, remplacement, choix du vaccin. Polio : toute <b>paralysie flasque aiguë</b> → 2 selles à ≥ 24 h d'intervalle, dans les 14 j.</p>
 </div></div>
-
-<div class="box dr"><div class="bt">Limites et effets indésirables neurologiques</div><div class="bb"><ul>
-<li><b>VPO</b> : <span class="r">PPAV et PVDVc</span> (surtout type 2) → switch VPOt → VPOb (avril 2016), VPI, nVPO2.</li>
-<li><b>Oreillons, souche Urabe</b> → méningite post-vaccinale → remplacée par Jeryl Lynn.</li>
-<li><b>Vaccin rabique sur tissu nerveux</b> (Semple) → encéphalomyélite → <span class="r">abandonné</span>.</li>
-<li><b>BCG</b> : BCGite disséminée si DICS ; ne protège pas de la TB pulmonaire de l'adulte.</li>
-<li><b>Pas de vaccin</b> : <i>Listeria</i>, SGB (en développement), <i>E. coli</i> K1, HSV, virus West Nile (homme).</li>
+<div class="box rd"><div class="bt">Neurologie post-vaccinale (rare) : à ne pas confondre</div><div class="bb"><ul>
+<li><b>ROR</b> : convulsions fébriles ≈ J6-J12 ; encéphalite ≈ 1/10<sup>6</sup> doses, <b>bien moins</b> que la rougeole (≈ 1/1000).</li>
+<li><b>VPO</b> : paralysie associée au vaccin ; excrétion prolongée si déficit immunitaire humoral.</li>
+<li><b>Coqueluche</b> : <span class="r">encéphalopathie dans les 7 j</span> après une dose → contre-indication de la valence coquelucheuse.</li>
+<li><b>Grippe inactivée</b> : Guillain-Barré, ≈ 1-2 cas/10<sup>6</sup> doses.</li>
+</ul></div></div>
+<div class="box dr"><div class="bt">Contre-indications et précautions</div><div class="bb"><ul>
+<li><b>Vivants</b> (BCG, ROR, VPO, varicelle) : <span class="r">contre-indiqués si immunodépression sévère ou grossesse</span>.</li>
+<li><b>Zona</b> : le RZV remplace le vaccin zona vivant (retiré dans de nombreux pays).</li>
+<li>2 vivants injectables : même jour ou ≥ 4 semaines d'intervalle.</li>
+<li>Rage en post-exposition : <b>aucune contre-indication</b>.</li>
 </ul></div></div>
 
 </div>
 
 <div class="col">
-
-<div class="box or"><div class="bt">Sujets à risque — vaccinations ciblées</div><div class="bb"><ul>
-<li><b>Asplénie / drépanocytose</b> : VPC puis VPP23 (≥ 8 sem), MenACWY + MenB, Hib.</li>
-<li><b>Déficit en complément, anti-C5</b> (éculizumab, ravulizumab) : MenACWY + MenB <span class="r">± antibioprophylaxie (vaccin insuffisant seul)</span>.</li>
-<li><b>Brèche ostéoméningée, implant cochléaire</b> : VPC puis VPP23.</li>
-<li><b>Immunodéprimés</b> : inactivés possibles ; <span class="r">vivants (BCG, ROR, VPO, varicelle) contre-indiqués</span>, aussi pendant la grossesse.</li>
-<li><b>Hajj / Omra</b> : certificat MenACWY exigé, ≥ 10 j avant le départ.</li>
+<div class="box or"><div class="bt">Terrains à risque</div><div class="bb"><ul>
+<li><b>Asplénie, drépanocytose</b> : pneumo, méningo ACWY + B, Hib. Splénectomie programmée : <b>≥ 2 sem. avant</b> ; en urgence : ≥ 2 sem. après.</li>
+<li><b>Déficit du complément, anti-C5</b> : méningo ACWY + B ≥ 2 sem. avant le traitement ; <span class="r">protection incomplète → antibioprophylaxie</span>.</li>
+<li><b>Brèche ostéoméningée, implant cochléaire</b> : pneumocoque. <b>HAS 2026</b> (France), à risque : 1 dose, <b>VPC21</b> préféré (adulte) ou <b>VPC20</b> (enfant ≥ 15 mois) ; remplace le schéma VPC → VPP23.</li>
+<li><b>Personnel de microbiologie</b> manipulant le méningocoque : ACWY + B.</li>
+<li><b>Hajj / Omra</b> : ACWY ≥ 10 j avant le départ (conjugué : valable 5 ans).</li>
 </ul></div></div>
 
-<div class="box gr"><div class="bt">Autour d'un cas d'infection invasive à méningocoque</div><div class="bb"><ul>
-<li><b>Chimioprophylaxie</b> des contacts proches au plus tôt (≤ 10 j après le dernier contact) : ciprofloxacine DU, rifampicine 2 j ou ceftriaxone IM DU.</li>
-<li><b>Vaccination</b> des contacts si sérogroupe vaccinal (A, C, W, Y : conjugué ; B : selon avis), dans les 10 j.</li>
-<li><b>Hib</b> : rifampicine aux contacts du foyer si enfant &lt; 4 ans non ou mal vacciné.</li>
+<div class="box rd"><div class="bt">Autour d'un cas</div><div class="bb">
+<table class="mt">
+<tr><th>Germe</th><th>Antibioprophylaxie</th><th>Vaccination</th></tr>
+<tr><td>Méningocoque</td><td>Oui, urgente (rifampicine, ciprofloxacine ou ceftriaxone)</td><td>En plus, si sérogroupe vaccinal (contacts)</td></tr>
+<tr><td>Hib</td><td>Rifampicine selon entourage</td><td>Mise à jour &lt; 5 ans</td></tr>
+<tr><td>Pneumocoque</td><td><span class="r">Non</span></td><td>Cas et terrain : à compléter</td></tr>
+</table>
+<p><span class="r">La vaccination ne remplace jamais l'antibioprophylaxie</span> (délai d'immunisation).</p>
+</div></div>
+
+<div class="box gr"><div class="bt">Rage : urgence vaccinale (schémas OMS 2018)</div><div class="bb"><ul>
+<li><b>Toujours</b> : lavage eau + savon 15 min, antiseptique.</li>
+<li><b>Catégorie II</b> (griffure, morsure superficielle sans saignement) : vaccin. <b>III</b> (transdermique, muqueuse, chauve-souris) : <b>vaccin + immunoglobulines</b> infiltrées dans la plaie (humaines 20 UI/kg, équines 40 UI/kg).</li>
+<li><b>PPE</b> : ID 2 sites J0-J3-J7 ; IM J0-J3-J7 + J14-28 ; ou Zagreb 2-1-1 (J0, J7, J21).</li>
+<li><b>Déjà vacciné</b> : rappels J0 et J3, <span class="r">sans immunoglobulines</span>.</li>
+<li><b>PrEP</b> : J0 et J7. Appliquer le protocole national.</li>
+<li><b>Ig équines</b> : pas de test cutané préalable ; <b>anticorps monoclonaux</b> = alternative aux Ig, si disponibles (OMS 2018).</li>
 </ul></div></div>
 
-<div class="box gr"><div class="bt">Schémas pratiques hors PEV</div><div class="bb"><ul>
-<li><b>Rage PrEP</b> (OMS 2018) : J0 + J7 (IM ou ID) → vétérinaires, laboratoire, voyageurs exposés.</li>
-<li><b>EJ</b> (inactivé, Ixiaro) : J0 + J28 ; schéma accéléré J0 + J7 chez 18–65 ans.</li>
-<li><b>TBE</b> : 3 doses (D2 à 1–3 mois, D3 à 5–12 mois après D2), 1er rappel à 3 ans.</li>
-<li><b>Deux vivants parentéraux</b> : même jour ou <span class="r">intervalle ≥ 4 semaines</span>.</li>
+<div class="box br"><div class="bt">Contexte et stratégie</div><div class="bb"><ul>
+<li><b>Ceinture africaine de la méningite</b> : conjugué A (2010) → quasi-disparition du A ; <b>Men5CV (ACWYX)</b> préqualifié et recommandé dans la ceinture par l'OMS en 2023.</li>
+<li><b>France 2025</b> : ACWY (à la place de C) + B obligatoires chez le nourrisson.</li>
+<li><b>Feuille de route OMS 2030</b> « vaincre la méningite » : éliminer les épidémies bactériennes, − 50 % de cas évitables par vaccin, − 70 % de décès.</li>
 </ul></div></div>
-
-<div class="box br"><div class="bt">Contexte algérien</div><div class="bb"><ul>
-<li>Vaccins du calendrier <b>obligatoires et gratuits</b> ; VPC obligatoire depuis l'arrêté de 2014.</li>
-<li>Certification « polio-free » en novembre 2016 ; <span class="r">résurgences de rougeole</span> (2018) → couverture ROR à surveiller.</li>
-<li>Algérie hors ceinture africaine de la méningite (Sahel) mais <b>rage endémique</b> → PEP fréquente.</li>
-</ul></div></div>
-
 <div class="box key"><div class="bt">À retenir / pièges d'examen</div><div class="bb"><ul>
-<li><span class="r">PS = T-indépendant → inefficace &lt; 2 ans</span> ; seul le conjugué donne mémoire et immunité de groupe.</li>
-<li>Méningocoque <b>hors PEV algérien</b> ; MenFive = 1er vaccin contre le sérogroupe <b>X</b>.</li>
-<li>Rage : vaccination <b>post-exposition</b> possible grâce à l'incubation longue ; <span class="r">aucune contre-indication à la PEP</span>.</li>
-<li>PESS = complication tardive de la rougeole naturelle → ROR 2 doses (11 et 18 m).</li>
+<li>Conjugué = T-dépendant → mémoire + ↓ portage ; <span class="r">polyosidique inefficace avant 2 ans</span>.</li>
+<li><span class="r">ACWY ne protège pas contre le sérogroupe B.</span></li>
+<li>VPP23 ≠ conjugué : pas d'effet sur le portage.</li>
+<li>Un vacciné peut faire une méningite : sérotype non couvert, immunodéficit, brèche → typer et explorer.</li>
 </ul></div></div>
-
 </div>
 </div>
